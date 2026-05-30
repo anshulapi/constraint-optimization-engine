@@ -1,0 +1,23 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# VS Code settings
+.vscode/
+
+# PyPy and Cython build files
+*.so
+*.pyd
+build/
+dist/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
